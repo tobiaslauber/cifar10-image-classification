@@ -1,0 +1,5 @@
+2026-01-07 18:24:38,815 INFO    MainThread:1015 [wandb_init.py:setup_run_log_directory():714] Logging user logs to /home/tobi/del_tobias/wandb/run-20260107_182438-ynnzf8sc/logs/debug.log
+2026-01-07 18:24:38,815 INFO    MainThread:1015 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to /home/tobi/del_tobias/wandb/run-20260107_182438-ynnzf8sc/logs/debug-internal.log
+2026-01-07 18:24:38,815 INFO    MainThread:1015 [wandb_init.py:init():841] calling init triggers
+2026-01-07 18:24:38,815 INFO    MainThread:1015 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'fold': 1, 'epochs': 10, 'batch_size': 64, 'learning_rate': 0.01, 'optimizer': 'SGD', 'model': 'SimpleCNN', '_wandb': {}}

@@ -1,0 +1,21 @@
+[Epoch 1/20] LR=0.1, BS=16 TrainAcc=43.1% ValAcc=54.3%
+[Epoch 2/20] LR=0.1, BS=16 TrainAcc=60.1% ValAcc=62.4%
+[Epoch 3/20] LR=0.1, BS=16 TrainAcc=67.0% ValAcc=64.6%
+[Epoch 4/20] LR=0.1, BS=16 TrainAcc=72.3% ValAcc=66.8%
+[Epoch 5/20] LR=0.1, BS=16 TrainAcc=76.6% ValAcc=65.5%
+[Epoch 6/20] LR=0.1, BS=16 TrainAcc=80.0% ValAcc=66.3%
+[Epoch 7/20] LR=0.1, BS=16 TrainAcc=83.1% ValAcc=65.6%
+[Epoch 8/20] LR=0.1, BS=16 TrainAcc=85.4% ValAcc=65.6%
+[Epoch 9/20] LR=0.1, BS=16 TrainAcc=86.8% ValAcc=63.8%
+[Epoch 10/20] LR=0.1, BS=16 TrainAcc=87.8% ValAcc=65.6%
+[Epoch 11/20] LR=0.1, BS=16 TrainAcc=88.4% ValAcc=64.0%
+[Epoch 12/20] LR=0.1, BS=16 TrainAcc=88.5% ValAcc=64.2%
+[Epoch 13/20] LR=0.1, BS=16 TrainAcc=89.5% ValAcc=64.4%
+[Epoch 14/20] LR=0.1, BS=16 TrainAcc=89.6% ValAcc=61.3%
+[Epoch 15/20] LR=0.1, BS=16 TrainAcc=89.6% ValAcc=63.5%
+[Epoch 16/20] LR=0.1, BS=16 TrainAcc=90.3% ValAcc=63.2%
+[Epoch 17/20] LR=0.1, BS=16 TrainAcc=88.9% ValAcc=62.9%
+[Epoch 18/20] LR=0.1, BS=16 TrainAcc=89.9% ValAcc=62.4%
+[Epoch 19/20] LR=0.1, BS=16 TrainAcc=89.7% ValAcc=62.4%
+[Epoch 20/20] LR=0.1, BS=16 TrainAcc=88.7% ValAcc=61.4%
+[34m[1mwandb[0m: [32m[41mERROR[0m The nbformat package was not found. It is required to save notebook history.

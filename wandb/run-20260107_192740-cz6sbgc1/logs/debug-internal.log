@@ -1,0 +1,14 @@
+{"time":"2026-01-07T19:27:40.963221961+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-07T19:27:43.628955005+01:00","level":"INFO","msg":"stream: created new stream","id":"cz6sbgc1"}
+{"time":"2026-01-07T19:27:43.629447433+01:00","level":"INFO","msg":"handler: started","stream_id":"cz6sbgc1"}
+{"time":"2026-01-07T19:27:43.630536577+01:00","level":"INFO","msg":"stream: started","id":"cz6sbgc1"}
+{"time":"2026-01-07T19:27:43.630695082+01:00","level":"INFO","msg":"writer: started","stream_id":"cz6sbgc1"}
+{"time":"2026-01-07T19:27:43.630745377+01:00","level":"INFO","msg":"sender: started","stream_id":"cz6sbgc1"}
+{"time":"2026-01-07T19:30:16.631406423+01:00","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/tobias-lauber1-fachhochschule-nordwestschweiz-fhnw/del-cifar10/cz6sbgc1/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2026-01-07T19:31:27.12205403+01:00","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/tobias-lauber1-fachhochschule-nordwestschweiz-fhnw/del-cifar10/cz6sbgc1/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2026-01-07T19:32:51.624744625+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-07T19:32:51.899279053+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-07T19:32:51.901364207+01:00","level":"INFO","msg":"stream: closing","id":"cz6sbgc1"}
+{"time":"2026-01-07T19:32:51.901380223+01:00","level":"INFO","msg":"handler: closed","stream_id":"cz6sbgc1"}
+{"time":"2026-01-07T19:32:51.901406161+01:00","level":"INFO","msg":"sender: closed","stream_id":"cz6sbgc1"}
+{"time":"2026-01-07T19:32:51.90141097+01:00","level":"INFO","msg":"stream: closed","id":"cz6sbgc1"}
