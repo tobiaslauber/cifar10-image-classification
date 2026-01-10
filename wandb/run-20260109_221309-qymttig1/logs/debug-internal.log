@@ -1,0 +1,6 @@
+{"time":"2026-01-09T22:13:09.731864575+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-09T22:13:10.413085739+01:00","level":"INFO","msg":"stream: created new stream","id":"qymttig1"}
+{"time":"2026-01-09T22:13:10.413166935+01:00","level":"INFO","msg":"handler: started","stream_id":"qymttig1"}
+{"time":"2026-01-09T22:13:10.413242718+01:00","level":"INFO","msg":"stream: started","id":"qymttig1"}
+{"time":"2026-01-09T22:13:10.413264059+01:00","level":"INFO","msg":"writer: started","stream_id":"qymttig1"}
+{"time":"2026-01-09T22:13:10.413289094+01:00","level":"INFO","msg":"sender: started","stream_id":"qymttig1"}

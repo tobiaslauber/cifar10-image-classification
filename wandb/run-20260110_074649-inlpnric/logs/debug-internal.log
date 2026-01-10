@@ -1,0 +1,12 @@
+{"time":"2026-01-10T07:46:49.620730555+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-10T07:46:51.326460274+01:00","level":"INFO","msg":"stream: created new stream","id":"inlpnric"}
+{"time":"2026-01-10T07:46:51.326674336+01:00","level":"INFO","msg":"stream: started","id":"inlpnric"}
+{"time":"2026-01-10T07:46:51.328705788+01:00","level":"INFO","msg":"handler: started","stream_id":"inlpnric"}
+{"time":"2026-01-10T07:46:51.328773671+01:00","level":"INFO","msg":"writer: started","stream_id":"inlpnric"}
+{"time":"2026-01-10T07:46:51.328825178+01:00","level":"INFO","msg":"sender: started","stream_id":"inlpnric"}
+{"time":"2026-01-10T07:54:11.369797184+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-10T07:54:11.572412874+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-10T07:54:11.574656997+01:00","level":"INFO","msg":"stream: closing","id":"inlpnric"}
+{"time":"2026-01-10T07:54:11.574681033+01:00","level":"INFO","msg":"handler: closed","stream_id":"inlpnric"}
+{"time":"2026-01-10T07:54:11.574704799+01:00","level":"INFO","msg":"sender: closed","stream_id":"inlpnric"}
+{"time":"2026-01-10T07:54:11.574708125+01:00","level":"INFO","msg":"stream: closed","id":"inlpnric"}

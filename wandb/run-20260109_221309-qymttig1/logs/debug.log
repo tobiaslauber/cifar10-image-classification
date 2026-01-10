@@ -1,0 +1,800 @@
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:setup_run_log_directory():714] Logging user logs to /home/tobi/del_tobias/wandb/run-20260109_221309-qymttig1/logs/debug.log
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to /home/tobi/del_tobias/wandb/run-20260109_221309-qymttig1/logs/debug-internal.log
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:monkeypatch_ipython():633] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7aa95b810d00>
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:init():841] calling init triggers
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'fold': 1, 'epochs': 10, 'batch_size': 64, 'learning_rate': 0.01, 'optimizer': 'SGD', 'model': 'SimpleCNN', '_wandb': {}}
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:init():889] starting backend
+2026-01-09 22:13:09,730 INFO    MainThread:1170 [wandb_init.py:init():892] sending inform_init request
+2026-01-09 22:13:09,731 INFO    MainThread:1170 [wandb_init.py:init():900] backend started and connected
+2026-01-09 22:13:09,732 INFO    MainThread:1170 [wandb_run.py:_label_probe_notebook():1334] probe notebook
+2026-01-09 22:13:09,738 INFO    MainThread:1170 [wandb_init.py:init():970] updated telemetry
+2026-01-09 22:13:09,742 INFO    MainThread:1170 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2026-01-09 22:13:10,736 INFO    MainThread:1170 [wandb_init.py:init():1041] starting run threads in backend
+2026-01-09 22:13:10,815 INFO    MainThread:1170 [wandb_run.py:_console_start():2521] atexit reg
+2026-01-09 22:13:10,815 INFO    MainThread:1170 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2026-01-09 22:13:10,815 INFO    MainThread:1170 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2026-01-09 22:13:10,815 INFO    MainThread:1170 [wandb_run.py:_redirect():2461] Redirects installed.
+2026-01-09 22:13:10,817 INFO    MainThread:1170 [wandb_init.py:init():1081] run started, returning control to user process
+2026-01-09 22:13:16,288 INFO    MainThread:1170 [wandb_init.py:_post_run_cell_hook():603] [no run ID] resuming backend
+2026-01-09 22:13:16,291 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:13:16,307 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:51,951 INFO    MainThread:1170 [jupyter.py:save_ipynb():359] [no run ID] not saving jupyter notebook
+2026-01-09 22:47:51,961 INFO    MainThread:1170 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] pausing backend
+2026-01-09 22:47:51,968 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:51,993 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:52,072 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:52,076 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:53,013 INFO    MainThread:1170 [wandb_init.py:_post_run_cell_hook():603] [no run ID] resuming backend
+2026-01-09 22:47:53,018 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 604, in _post_run_cell_hook
+    self.backend.interface.publish_resume()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 811, in publish_resume
+    self._publish_resume(resume)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 334, in _publish_resume
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:53,100 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 604, in _post_run_cell_hook
+    self.backend.interface.publish_resume()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 811, in publish_resume
+    self._publish_resume(resume)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 334, in _publish_resume
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:53,143 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 604, in _post_run_cell_hook
+    self.backend.interface.publish_resume()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 811, in publish_resume
+    self._publish_resume(resume)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 334, in _publish_resume
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2026-01-09 22:47:53,146 ERROR   wandb-AsyncioManager-main:1170 [asyncio_manager.py:fn_wrap_exceptions():183] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 604, in _post_run_cell_hook
+    self.backend.interface.publish_resume()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 811, in publish_resume
+    self._publish_resume(resume)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 334, in _publish_resume
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/IPython/core/events.py", line 82, in trigger
+    func(*args, **kwargs)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 593, in _pre_run_cell_hook
+    self.backend.interface.publish_pause()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 803, in publish_pause
+    self._publish_pause(pause)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 330, in _publish_pause
+    self._publish(rec)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 46, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 181, in fn_wrap_exceptions
+    await fn()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/home/tobi/miniconda3/envs/del_vs/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe

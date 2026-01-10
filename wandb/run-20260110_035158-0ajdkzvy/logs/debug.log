@@ -1,0 +1,35 @@
+2026-01-10 03:51:58,296 INFO    MainThread:189222 [wandb_init.py:setup_run_log_directory():714] Logging user logs to /home/tobi/del_tobias/wandb/run-20260110_035158-0ajdkzvy/logs/debug.log
+2026-01-10 03:51:58,297 INFO    MainThread:189222 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to /home/tobi/del_tobias/wandb/run-20260110_035158-0ajdkzvy/logs/debug-internal.log
+2026-01-10 03:51:58,297 INFO    MainThread:189222 [wandb_init.py:monkeypatch_ipython():633] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x709c1dff6800>
+2026-01-10 03:51:58,297 INFO    MainThread:189222 [wandb_init.py:init():841] calling init triggers
+2026-01-10 03:51:58,297 INFO    MainThread:189222 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-01-10 03:51:58,297 INFO    MainThread:189222 [wandb_init.py:init():889] starting backend
+2026-01-10 03:51:58,297 INFO    MainThread:189222 [wandb_init.py:init():892] sending inform_init request
+2026-01-10 03:51:58,299 INFO    MainThread:189222 [wandb_init.py:init():900] backend started and connected
+2026-01-10 03:51:58,302 INFO    MainThread:189222 [wandb_run.py:_label_probe_notebook():1334] probe notebook
+2026-01-10 03:51:58,309 INFO    MainThread:189222 [wandb_init.py:init():970] updated telemetry
+2026-01-10 03:51:58,312 INFO    MainThread:189222 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2026-01-10 03:52:00,404 INFO    MainThread:189222 [wandb_init.py:init():1041] starting run threads in backend
+2026-01-10 03:52:00,447 INFO    MainThread:189222 [wandb_run.py:_console_start():2521] atexit reg
+2026-01-10 03:52:00,448 INFO    MainThread:189222 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2026-01-10 03:52:00,448 INFO    MainThread:189222 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2026-01-10 03:52:00,448 INFO    MainThread:189222 [wandb_run.py:_redirect():2461] Redirects installed.
+2026-01-10 03:52:00,449 INFO    MainThread:189222 [wandb_init.py:init():1081] run started, returning control to user process
+2026-01-10 03:52:01,332 INFO    MainThread:189222 [wandb_init.py:_post_run_cell_hook():603] [no run ID] resuming backend
+2026-01-10 03:56:04,727 INFO    MainThread:189222 [jupyter.py:save_ipynb():359] [no run ID] not saving jupyter notebook
+2026-01-10 03:56:04,727 INFO    MainThread:189222 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] pausing backend
+2026-01-10 03:56:04,730 INFO    MainThread:189222 [wandb_init.py:_post_run_cell_hook():603] [no run ID] resuming backend
+2026-01-10 03:58:43,131 INFO    MainThread:189222 [jupyter.py:save_ipynb():359] [no run ID] not saving jupyter notebook
+2026-01-10 03:58:43,143 INFO    MainThread:189222 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] pausing backend
+2026-01-10 03:58:43,162 INFO    MainThread:189222 [wandb_init.py:_post_run_cell_hook():603] [no run ID] resuming backend
+2026-01-10 03:58:45,583 INFO    MainThread:189222 [jupyter.py:save_ipynb():359] [no run ID] not saving jupyter notebook
+2026-01-10 03:58:45,583 INFO    MainThread:189222 [wandb_init.py:_pre_run_cell_hook():592] [no run ID] pausing backend
+2026-01-10 03:58:45,922 INFO    MainThread:189222 [wandb_run.py:_finish():2287] finishing run tobias-lauber1-fachhochschule-nordwestschweiz-fhnw/del-cifar10/0ajdkzvy
+2026-01-10 03:58:45,923 INFO    MainThread:189222 [jupyter.py:save_history():435] not saving jupyter history
+2026-01-10 03:58:45,923 INFO    MainThread:189222 [jupyter.py:save_ipynb():359] not saving jupyter notebook
+2026-01-10 03:58:45,923 INFO    MainThread:189222 [wandb_init.py:_jupyter_teardown():618] cleaning up jupyter logic
+2026-01-10 03:58:45,923 INFO    MainThread:189222 [wandb_run.py:_atexit_cleanup():2486] got exitcode: 0
+2026-01-10 03:58:45,924 INFO    MainThread:189222 [wandb_run.py:_restore():2468] restore
+2026-01-10 03:58:45,924 INFO    MainThread:189222 [wandb_run.py:_restore():2474] restore done
+2026-01-10 03:58:47,095 INFO    MainThread:189222 [wandb_run.py:_footer_sync_info():3862] logging synced files

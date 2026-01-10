@@ -1,0 +1,39 @@
+{
+  "os":  "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python":  "CPython 3.10.18",
+  "startedAt":  "2026-01-08T01:17:59.035542Z",
+  "program":  "/home/tobi/del_tobias/main.ipynb",
+  "codePath":  "/home/tobi/del_tobias/main.ipynb",
+  "codePathLocal":  "main.ipynb",
+  "git":  {
+    "remote":  "git@gitlab.fhnw.ch:tobias.lauber1/del-tobias.git",
+    "commit":  "097ecb8267eaff3a52fa7c2c701595af951fab04"
+  },
+  "email":  "tobias.lauber1@students.fhnw.ch",
+  "root":  "/home/tobi/del_tobias",
+  "host":  "DESKTOP-H6691V5",
+  "executable":  "/home/tobi/miniconda3/envs/del_vs/bin/python",
+  "cpu_count":  10,
+  "cpu_count_logical":  20,
+  "gpu":  "NVIDIA RTX 2000 Ada Generation Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "1081101176832",
+      "used":  "413988401152"
+    }
+  },
+  "memory":  {
+    "total":  "16598077440"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA RTX 2000 Ada Generation Laptop GPU",
+      "memoryTotal":  "8585740288",
+      "architecture":  "Ada",
+      "uuid":  "GPU-bc1c71fd-cbb9-f89a-fadb-a2c93d36da96"
+    }
+  ],
+  "cudaVersion":  "13.0",
+  "writerId":  "tepzacscsgcu96wfqxst2y3r6ch41ko5"
+}

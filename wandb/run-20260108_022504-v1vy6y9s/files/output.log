@@ -1,0 +1,11 @@
+Epoch [1/10] Train Loss: 2.2532, Val Loss: 2.1201, Train Acc: 17.05%, Val Acc: 24.80%
+Epoch [2/10] Train Loss: 2.0137, Val Loss: 1.9718, Train Acc: 27.31%, Val Acc: 30.29%
+Epoch [3/10] Train Loss: 1.8765, Val Loss: 1.7957, Train Acc: 33.26%, Val Acc: 36.25%
+Epoch [4/10] Train Loss: 1.7311, Val Loss: 1.6384, Train Acc: 38.45%, Val Acc: 41.20%
+Epoch [5/10] Train Loss: 1.6016, Val Loss: 1.5632, Train Acc: 42.74%, Val Acc: 43.69%
+Epoch [6/10] Train Loss: 1.5005, Val Loss: 1.4697, Train Acc: 46.36%, Val Acc: 47.45%
+Epoch [7/10] Train Loss: 1.4287, Val Loss: 1.4238, Train Acc: 49.16%, Val Acc: 48.41%
+Epoch [8/10] Train Loss: 1.3755, Val Loss: 1.3685, Train Acc: 51.07%, Val Acc: 51.43%
+Epoch [9/10] Train Loss: 1.3302, Val Loss: 1.3063, Train Acc: 52.88%, Val Acc: 54.24%
+Epoch [10/10] Train Loss: 1.2900, Val Loss: 1.2847, Train Acc: 54.15%, Val Acc: 54.29%
+[34m[1mwandb[0m: [32m[41mERROR[0m The nbformat package was not found. It is required to save notebook history.

@@ -1,0 +1,6 @@
+{"time":"2026-01-10T04:36:49.290111601+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-10T04:36:51.401438971+01:00","level":"INFO","msg":"stream: created new stream","id":"endj144c"}
+{"time":"2026-01-10T04:36:51.40178815+01:00","level":"INFO","msg":"handler: started","stream_id":"endj144c"}
+{"time":"2026-01-10T04:36:51.40290134+01:00","level":"INFO","msg":"stream: started","id":"endj144c"}
+{"time":"2026-01-10T04:36:51.403087897+01:00","level":"INFO","msg":"sender: started","stream_id":"endj144c"}
+{"time":"2026-01-10T04:36:51.403141053+01:00","level":"INFO","msg":"writer: started","stream_id":"endj144c"}

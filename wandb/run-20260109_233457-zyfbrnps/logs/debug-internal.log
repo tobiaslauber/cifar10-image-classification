@@ -1,0 +1,6 @@
+{"time":"2026-01-09T23:34:57.737620161+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-09T23:34:58.415863774+01:00","level":"INFO","msg":"stream: created new stream","id":"zyfbrnps"}
+{"time":"2026-01-09T23:34:58.41627183+01:00","level":"INFO","msg":"stream: started","id":"zyfbrnps"}
+{"time":"2026-01-09T23:34:58.416365441+01:00","level":"INFO","msg":"handler: started","stream_id":"zyfbrnps"}
+{"time":"2026-01-09T23:34:58.416564854+01:00","level":"INFO","msg":"writer: started","stream_id":"zyfbrnps"}
+{"time":"2026-01-09T23:34:58.416594782+01:00","level":"INFO","msg":"sender: started","stream_id":"zyfbrnps"}

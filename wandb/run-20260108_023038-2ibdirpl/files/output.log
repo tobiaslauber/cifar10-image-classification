@@ -1,0 +1,21 @@
+Epoch [1/20] Train Loss: 2.2312, Val Loss: 2.0768, Train Acc: 17.88%, Val Acc: 27.25%
+Epoch [2/20] Train Loss: 1.9803, Val Loss: 1.9729, Train Acc: 29.41%, Val Acc: 29.28%
+Epoch [3/20] Train Loss: 1.8606, Val Loss: 1.7851, Train Acc: 34.05%, Val Acc: 36.49%
+Epoch [4/20] Train Loss: 1.7354, Val Loss: 1.6493, Train Acc: 38.48%, Val Acc: 41.51%
+Epoch [5/20] Train Loss: 1.6132, Val Loss: 1.5556, Train Acc: 42.78%, Val Acc: 44.81%
+Epoch [6/20] Train Loss: 1.5083, Val Loss: 1.5081, Train Acc: 46.14%, Val Acc: 46.16%
+Epoch [7/20] Train Loss: 1.4336, Val Loss: 1.4147, Train Acc: 49.20%, Val Acc: 49.73%
+Epoch [8/20] Train Loss: 1.3797, Val Loss: 1.3966, Train Acc: 50.84%, Val Acc: 50.97%
+Epoch [9/20] Train Loss: 1.3315, Val Loss: 1.3548, Train Acc: 52.76%, Val Acc: 52.26%
+Epoch [10/20] Train Loss: 1.2873, Val Loss: 1.2929, Train Acc: 54.37%, Val Acc: 53.89%
+Epoch [11/20] Train Loss: 1.2495, Val Loss: 1.2921, Train Acc: 55.78%, Val Acc: 53.80%
+Epoch [12/20] Train Loss: 1.2102, Val Loss: 1.2685, Train Acc: 57.28%, Val Acc: 54.84%
+Epoch [13/20] Train Loss: 1.1742, Val Loss: 1.2098, Train Acc: 58.53%, Val Acc: 57.44%
+Epoch [14/20] Train Loss: 1.1407, Val Loss: 1.1931, Train Acc: 59.79%, Val Acc: 58.39%
+Epoch [15/20] Train Loss: 1.1101, Val Loss: 1.1775, Train Acc: 60.98%, Val Acc: 58.16%
+Epoch [16/20] Train Loss: 1.0798, Val Loss: 1.1093, Train Acc: 62.03%, Val Acc: 61.44%
+Epoch [17/20] Train Loss: 1.0498, Val Loss: 1.1051, Train Acc: 63.55%, Val Acc: 61.60%
+Epoch [18/20] Train Loss: 1.0213, Val Loss: 1.0807, Train Acc: 63.99%, Val Acc: 62.20%
+Epoch [19/20] Train Loss: 0.9938, Val Loss: 1.1045, Train Acc: 65.23%, Val Acc: 61.38%
+Epoch [20/20] Train Loss: 0.9690, Val Loss: 1.0684, Train Acc: 66.28%, Val Acc: 62.39%
+[34m[1mwandb[0m: [32m[41mERROR[0m The nbformat package was not found. It is required to save notebook history.

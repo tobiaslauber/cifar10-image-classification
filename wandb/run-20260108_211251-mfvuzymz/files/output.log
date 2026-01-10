@@ -1,0 +1,10 @@
+Epoch [1/10] Train Loss: 2.2267, Val Loss: 2.0614, Train Acc: 19.45%, Val Acc: 27.77%
+Epoch [2/10] Train Loss: 1.9883, Val Loss: 1.9074, Train Acc: 28.84%, Val Acc: 31.96%
+Epoch [3/10] Train Loss: 1.8531, Val Loss: 1.7761, Train Acc: 34.46%, Val Acc: 36.51%
+Epoch [4/10] Train Loss: 1.7132, Val Loss: 1.6359, Train Acc: 39.28%, Val Acc: 42.64%
+Epoch [5/10] Train Loss: 1.5830, Val Loss: 1.5124, Train Acc: 43.37%, Val Acc: 46.09%
+Epoch [6/10] Train Loss: 1.4899, Val Loss: 1.4449, Train Acc: 46.90%, Val Acc: 48.37%
+Epoch [7/10] Train Loss: 1.4236, Val Loss: 1.5425, Train Acc: 49.24%, Val Acc: 45.61%
+Epoch [8/10] Train Loss: 1.3657, Val Loss: 1.3659, Train Acc: 51.26%, Val Acc: 51.47%
+Epoch [9/10] Train Loss: 1.3242, Val Loss: 1.3590, Train Acc: 52.72%, Val Acc: 50.73%
+Epoch [10/10] Train Loss: 1.2831, Val Loss: 1.2855, Train Acc: 54.64%, Val Acc: 54.26%

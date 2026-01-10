@@ -1,0 +1,12 @@
+{"time":"2026-01-10T08:05:45.378635143+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-10T08:05:45.733990951+01:00","level":"INFO","msg":"stream: created new stream","id":"wgi4sroi"}
+{"time":"2026-01-10T08:05:45.734079266+01:00","level":"INFO","msg":"handler: started","stream_id":"wgi4sroi"}
+{"time":"2026-01-10T08:05:45.734236833+01:00","level":"INFO","msg":"stream: started","id":"wgi4sroi"}
+{"time":"2026-01-10T08:05:45.73426246+01:00","level":"INFO","msg":"writer: started","stream_id":"wgi4sroi"}
+{"time":"2026-01-10T08:05:45.734276428+01:00","level":"INFO","msg":"sender: started","stream_id":"wgi4sroi"}
+{"time":"2026-01-10T08:10:01.911542488+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-10T08:10:02.212490287+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-10T08:10:02.216397658+01:00","level":"INFO","msg":"stream: closing","id":"wgi4sroi"}
+{"time":"2026-01-10T08:10:02.216417663+01:00","level":"INFO","msg":"handler: closed","stream_id":"wgi4sroi"}
+{"time":"2026-01-10T08:10:02.216458882+01:00","level":"INFO","msg":"sender: closed","stream_id":"wgi4sroi"}
+{"time":"2026-01-10T08:10:02.216463936+01:00","level":"INFO","msg":"stream: closed","id":"wgi4sroi"}

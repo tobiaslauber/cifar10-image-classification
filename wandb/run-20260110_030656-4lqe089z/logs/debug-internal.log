@@ -1,0 +1,14 @@
+{"time":"2026-01-10T03:06:56.038652345+01:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-10T03:06:57.811440353+01:00","level":"INFO","msg":"stream: created new stream","id":"4lqe089z"}
+{"time":"2026-01-10T03:06:57.811493189+01:00","level":"INFO","msg":"handler: started","stream_id":"4lqe089z"}
+{"time":"2026-01-10T03:06:57.811616431+01:00","level":"INFO","msg":"stream: started","id":"4lqe089z"}
+{"time":"2026-01-10T03:06:57.811626589+01:00","level":"INFO","msg":"writer: started","stream_id":"4lqe089z"}
+{"time":"2026-01-10T03:06:57.811646681+01:00","level":"INFO","msg":"sender: started","stream_id":"4lqe089z"}
+{"time":"2026-01-10T03:06:59.019409328+01:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2026-01-10T03:06:59.019948043+01:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2026-01-10T03:06:59.559660163+01:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-10T03:06:59.795092988+01:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-10T03:06:59.803745648+01:00","level":"INFO","msg":"stream: closing","id":"4lqe089z"}
+{"time":"2026-01-10T03:06:59.803759856+01:00","level":"INFO","msg":"handler: closed","stream_id":"4lqe089z"}
+{"time":"2026-01-10T03:06:59.80382062+01:00","level":"INFO","msg":"sender: closed","stream_id":"4lqe089z"}
+{"time":"2026-01-10T03:06:59.80382745+01:00","level":"INFO","msg":"stream: closed","id":"4lqe089z"}
