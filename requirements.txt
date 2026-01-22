@@ -1,4 +1,7 @@
-nbformat
-wandb
-numpy
-pandas
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.2.5
+matplotlib==3.10.6
+scikit-learn==1.5.2
+wandb==0.23.1
+pillow==10.4.0
